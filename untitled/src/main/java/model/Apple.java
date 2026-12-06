@@ -14,10 +14,7 @@ public class Apple extends Food {
 
     @Override
     public double getDiscount() {
-        if (Colour.RED.equals(colour)) {
-            return Discount.RED_APPLE;
-        }
-        return 0;
+        return Colour.RED.equals(colour) ? Discount.RED_APPLE : 0;
     }
 
 
